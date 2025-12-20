@@ -1,1 +1,4 @@
 .idea/
+YOLO_segmentation/MFSD/1
+YOLO_segmentation/MFSD/2
+YOLO_segmentation/yolov8n-seg.pt
